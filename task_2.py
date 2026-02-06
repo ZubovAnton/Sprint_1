@@ -7,6 +7,7 @@ class Tester:
 
     def __init__(self, name):
         self.name = name
+        self.tester_deadline = False
 
     def work_hard(self, deadline):
         self.tester_deadline = deadline
